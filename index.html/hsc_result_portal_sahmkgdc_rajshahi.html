@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSC Result - Shahid Abul Hasnat Mohammad Kamaruzzaman Govt. Degree College</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Hind Siliguri for sharp Bengali typography & Inter for clean English text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Base typography matching the official college portal */
+        body {
+            font-family: 'Inter', 'Hind Siliguri', Arial, sans-serif;
+            background-color: #eeeeee;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .font-bengali {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        /* Bootstrap-style form input focus */
+        .portal-input {
+            width: 100%;
+            height: 36px;
+            padding: 6px 12px;
+            font-size: 14px;
+            line-height: 1.42857143;
+            color: #555555;
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            border-radius: 4px;
+            box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
+            transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+        }
+
+        .portal-input:focus {
+            border-color: #66afe9;
+            outline: 0;
+            box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.6);
+        }
+
+        /* Student Info Table styling */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .info-table tr {
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .info-table td {
+            padding: 8px 12px;
+            vertical-align: middle;
+        }
+
+        .info-table td:first-child {
+            font-weight: 700;
+            width: 28%;
+            color: #333333;
+        }
+
+        /* Marks Table styling */
+        .marks-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-top: 25px;
+        }
+
+        .marks-table th,
+        .marks-table td {
+            border: 1px solid #dddddd;
+            padding: 8px 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .marks-table th {
+            font-weight: 700;
+            background-color: #ffffff;
+            color: #333333;
+        }
+
+        .marks-table tbody tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        /* Print styles for clean PDF transcript download */
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .main-container {
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+            }
+            .content-card {
+                box-shadow: none !important;
+                border: none !important;
+                padding: 20px 10px !important;
+            }
+            .header-banner {
+                background-color: #2c73b4 !important;
+                color: #ffffff !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#eeeeee] min-h-screen flex flex-col">
+
+    <!-- Main Centered Container -->
+    <div class="main-container w-full max-w-[960px] mx-auto min-h-screen flex flex-col px-0 sm:px-3">
+
+        <!-- Top Header Banner -->
+        <header class="header-banner bg-[#2c73b4] text-white px-4 py-5 sm:px-6 sm:pt-5 sm:pb-[18px] shadow-sm">
+            <!-- Top Row: College Logo, College Name, Bangladesh Govt Emblem -->
+            <div class="flex items-center justify-between gap-3 sm:gap-5">
+                
+                <!-- Left: College Logo SVG Recreation -->
+                <div class="shrink-0">
+                    <svg class="w-[60px] h-[60px] sm:w-[76px] sm:h-[76px] rounded-full shadow-sm bg-white" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="College Logo">
+                        <!-- White Background Circle -->
+                        <circle cx="100" cy="100" r="96" fill="#ffffff" stroke="#d91e2a" stroke-width="6"/>
+                        <!-- Inner Green Ring -->
+                        <circle cx="100" cy="100" r="68" fill="#ffffff" stroke="#007a3d" stroke-width="5"/>
+                        
+                        <!-- Circular Text Paths -->
+                        <defs>
+                            <path id="collegeTopArc" d="M 24,112 A 77,77 0 1,1 176,112" />
+                            <path id="collegeBottomArc" d="M 45,152 A 76,76 0 0,0 155,152" />
+                        </defs>
+                        
+                        <!-- Top Red Bengali Text -->
+                        <text fill="#c8102e" font-size="11.5" font-weight="700" font-family="Hind Siliguri, sans-serif">
+                            <textPath href="#collegeTopArc" startOffset="50%" text-anchor="middle">
+                                শহীদ আবুল হাসনাত মোহাম্মদ কামারুজ্জামান সরকারি ডিগ্রি কলেজ
+                            </textPath>
+                        </text>
+
+                        <!-- Bottom Green Bengali Text -->
+                        <text fill="#007a3d" font-size="15" font-weight="700" font-family="Hind Siliguri, sans-serif">
+                            <textPath href="#collegeBottomArc" startOffset="50%" text-anchor="middle">
+                                রাজশাহী
+                            </textPath>
+                        </text>
+
+                        <!-- Two Green Stars -->
+                        <polygon points="39,144 41.5,150 48,150 42.8,153.8 44.8,160 39,156.2 33.2,160 35.2,153.8 30,150 36.5,150" fill="#007a3d"/>
+                        <polygon points="161,144 163.5,150 170,150 164.8,153.8 166.8,160 161,156.2 155.2,160 157.2,153.8 152,150 158.5,150" fill="#007a3d"/>
+
+                        <!-- Center Blue Emblem: Half Sun / Dome, Fountain Pen Nib, and Open Book -->
+                        <g fill="#233292">
+                            <!-- Top Dome / Rising Sun -->
+                            <path d="M 65,78 A 40,36 0 0,1 142,78 Z" />
+                            <!-- Pen Nib Cutout & Tip -->
+                            <path d="M 118,46 L 128,53 L 103,86 L 94,81 Z" fill="#ffffff"/>
+                            <path d="M 121,49 L 126,53 L 102,84 L 97,80 Z" fill="#233292"/>
+                            <!-- Open Book Pages -->
+                            <path d="M 45,84 Q 75,80 98,95 Q 116,84 128,83 L 128,90 Q 114,91 98,101 Q 75,87 45,91 Z" />
+                            <path d="M 46,94 Q 75,90 98,104 Q 116,93 136,92 L 136,98 Q 116,99 98,110 Q 75,97 46,100 Z" />
+                            <path d="M 48,104 Q 75,100 98,113 Q 118,102 140,101 L 140,145 L 134,148 L 134,108 Q 116,109 98,119 Q 75,107 48,110 Z" />
+                            <!-- Book Base / Spine Lines -->
+                            <rect x="92" y="114" width="12" height="44" rx="2"/>
+                            <rect x="64" y="118" width="24" height="4" rx="1"/>
+                            <rect x="68" y="126" width="20" height="4" rx="1"/>
+                            <rect x="72" y="134" width="16" height="4" rx="1"/>
+                            <rect x="76" y="142" width="12" height="4" rx="1"/>
+                            <rect x="139" y="118" width="22" height="4" rx="1"/>
+                            <rect x="139" y="126" width="18" height="4" rx="1"/>
+                            <rect x="139" y="134" width="14" height="4" rx="1"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Center: College Title in Bengali & English -->
+                <div class="text-center flex-1 px-1">
+                    <h1 class="font-bengali font-bold text-[17px] sm:text-[22px] leading-snug tracking-wide drop-shadow-sm">
+                        শহীদ আবুল হাসনাত মোহাম্মদ কামারুজ্জামান সরকারি ডিগ্রি কলেজ
+                    </h1>
+                    <p class="text-[11px] sm:text-[14px] text-blue-50 font-normal mt-0.5 leading-tight">
+                        Shahid Abul Hasnat Mohammad Kamaruzzaman Govt. Degree College
+                    </p>
+                </div>
+
+                <!-- Right: Bangladesh Government Emblem SVG Recreation -->
+                <div class="shrink-0">
+                    <svg class="w-[60px] h-[60px] sm:w-[76px] sm:h-[76px] rounded-full shadow-sm bg-white" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Government of Bangladesh Emblem">
+                        <!-- White Outer Circle with Green Border -->
+                        <circle cx="100" cy="100" r="96" fill="#ffffff" stroke="#006a4e" stroke-width="5"/>
+                        <!-- Red Inner Circle -->
+                        <circle cx="100" cy="100" r="56" fill="#da291c"/>
+                        
+                        <!-- Yellow Silhouette of Bangladesh Map -->
+                        <path d="M 88,60 L 95,62 L 100,68 L 108,71 L 116,74 L 122,78 L 121,85 L 125,90 L 120,97 L 114,102 L 116,112 L 122,122 L 125,134 L 120,138 L 116,128 L 112,118 L 106,116 L 102,124 L 97,125 L 92,121 L 87,124 L 82,120 L 84,110 L 80,103 L 76,97 L 82,91 L 78,84 L 84,78 L 80,71 L 86,66 Z" fill="#ffdf00"/>
+
+                        <!-- Circular Text Paths -->
+                        <defs>
+                            <path id="bdTopArc" d="M 28,106 A 72,72 0 1,1 172,106" />
+                            <path id="bdBottomArc" d="M 44,154 A 74,74 0 0,0 156,154" />
+                        </defs>
+
+                        <!-- Top Green Text -->
+                        <text fill="#006a4e" font-size="16" font-weight="700" font-family="Hind Siliguri, sans-serif">
+                            <textPath href="#bdTopArc" startOffset="50%" text-anchor="middle">
+                                গণপ্রজাতন্ত্রী বাংলাদেশ
+                            </textPath>
+                        </text>
+
+                        <!-- Bottom Green Text -->
+                        <text fill="#006a4e" font-size="18" font-weight="700" font-family="Hind Siliguri, sans-serif">
+                            <textPath href="#bdBottomArc" startOffset="50%" text-anchor="middle">
+                                সরকার
+                            </textPath>
+                        </text>
+
+                        <!-- 4 Red Stars on Left and Right Sides -->
+                        <g fill="#da291c">
+                            <!-- Left Top Star -->
+                            <polygon points="34,116 36.2,121.5 42,121.5 37.3,125 39,130.5 34,127.2 29,130.5 30.7,125 26,121.5 31.8,121.5"/>
+                            <!-- Left Bottom Star -->
+                            <polygon points="46,138 48.2,143.5 54,143.5 49.3,147 51,152.5 46,149.2 41,152.5 42.7,147 38,143.5 43.8,143.5"/>
+                            <!-- Right Top Star -->
+                            <polygon points="166,116 168.2,121.5 174,121.5 169.3,125 171,130.5 166,127.2 161,130.5 162.7,125 158,121.5 163.8,121.5"/>
+                            <!-- Right Bottom Star -->
+                            <polygon points="154,138 156.2,143.5 162,143.5 157.3,147 159,152.5 154,149.2 149,152.5 150.7,147 146,143.5 151.8,143.5"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Bottom Row of Header: HSC Result -->
+            <div class="text-center mt-3">
+                <h2 class="text-[20px] sm:text-[22px] font-bold tracking-wide text-white">
+                    HSC Result
+                </h2>
+            </div>
+        </header>
+
+        <!-- Main Content Card -->
+        <main class="content-card bg-white border border-gray-200 shadow-sm px-5 py-7 sm:px-10 sm:py-8 mb-5">
+
+            <!-- ========================================================= -->
+            <!-- VIEW 1: SEARCH / LOGIN FORM VIEW                          -->
+            <!-- ========================================================= -->
+            <section id="searchView">
+                <!-- Instruction Box -->
+                <div class="bg-[#f9f9f9] border border-[#e5e5e5] rounded-[4px] px-5 py-4 text-center mb-8">
+                    <h3 class="font-bengali font-bold text-[#a94442] text-[16px] sm:text-[17px]">
+                        ক্লাস টেস্ট ফলাফল দেখার নির্দেশনা
+                    </h3>
+                    <p class="font-bengali text-[#333333] text-[14px] mt-1.5 leading-relaxed">
+                        ক্লাস টেস্টের ফলাফল দেখতে হলে প্রথমে বার্ষিক পরীক্ষা (Annual Exam) নির্বাচন করুন। এরপর যে ক্লাস টেস্টের ফলাফল দেখতে চান, সেটি নির্বাচন করুন।
+                    </p>
+                </div>
+
+                <!-- Error Alert Box (Hidden by default) -->
+                <div id="errorAlert" class="hidden max-w-[560px] mx-auto mb-5 bg-[#f2dede] border border-[#ebccd1] text-[#a94442] px-4 py-3 rounded-[4px] text-[14px] flex items-center justify-between" role="alert">
+                    <span id="errorText"></span>
+                    <button type="button" onclick="hideError()" class="text-[#a94442] font-bold ml-3 hover:opacity-75">&times;</button>
+                </div>
+
+                <!-- Centered Horizontal Search Form -->
+                <form id="resultSearchForm" class="max-w-[560px] mx-auto space-y-4" novalidate>
+                    
+                    <!-- Row 1: Student ID -->
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-5">
+                        <label for="studentId" class="sm:w-[28%] sm:text-right font-bold text-[14px] text-[#333333]">
+                            Student ID
+                        </label>
+                        <div class="sm:w-[72%]">
+                            <input type="text" id="studentId" name="studentId" class="portal-input" placeholder="Enter Student ID" autocomplete="off" required>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Level -->
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-5">
+                        <label for="level" class="sm:w-[28%] sm:text-right font-bold text-[14px] text-[#333333]">
+                            Level
+                        </label>
+                        <div class="sm:w-[72%]">
+                            <select id="level" name="level" class="portal-input" required>
+                                <option value="">---Please Select Level---</option>
+                                <option value="HSC 1st Year">HSC 1st Year</option>
+                                <option value="HSC 2nd Year">HSC 2nd Year</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Exam -->
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-5">
+                        <label for="exam" class="sm:w-[28%] sm:text-right font-bold text-[14px] text-[#333333]">
+                            Exam
+                        </label>
+                        <div class="sm:w-[72%]">
+                            <select id="exam" name="exam" class="portal-input" required>
+                                <option value="">---Please Select Exam---</option>
+                                <option value="Annual Examination">Annual Examination</option>
+                                <option value="Class Test-1">Class Test-1</option>
+                                <option value="Half Yearly Examination">Half Yearly Examination</option>
+                                <option value="HSC MODEL TEST 2026">HSC MODEL TEST 2026</option>
+                                <option value="Pre-test Examination">Pre-test Examination</option>
+                                <option value="Test Examination">Test Examination</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Row 4: Class Test -->
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-5">
+                        <label for="classTest" class="sm:w-[28%] sm:text-right font-bold text-[14px] text-[#333333]">
+                            Class Test
+                        </label>
+                        <div class="sm:w-[72%]">
+                            <select id="classTest" name="classTest" class="portal-input">
+                                <option value="">Select class test</option>
+                                <option value="1st Class Test">1st Class Test</option>
+                                <option value="None">None</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Row 5: Search Button -->
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-5 pt-2">
+                        <div class="hidden sm:block sm:w-[28%]"></div>
+                        <div class="sm:w-[72%]">
+                            <button type="submit" class="bg-[#2c73b4] hover:bg-[#205c94] active:bg-[#1a4b7a] text-white font-medium text-[14px] px-[18px] py-[8px] rounded-[4px] transition-colors cursor-pointer shadow-xs">
+                                Search
+                            </button>
+                        </div>
+                    </div>
+
+                </form>
+            </section>
+
+            <!-- ========================================================= -->
+            <!-- VIEW 2: RESULT SHEET VIEW (Hidden initially)              -->
+            <!-- ========================================================= -->
+            <section id="resultView" class="hidden">
+                
+                <!-- Student Info Table -->
+                <div class="overflow-x-auto">
+                    <table class="info-table">
+                        <tbody>
+                            <tr>
+                                <td>Exam</td>
+                                <td id="resExam">Class Test-1 - 2026</td>
+                            </tr>
+                            <tr>
+                                <td>Class Test</td>
+                                <td id="resClassTest">1st Class Test</td>
+                            </tr>
+                            <tr>
+                                <td>Name</td>
+                                <td id="resName">MD. SHAMS AL RAFIN</td>
+                            </tr>
+                            <tr>
+                                <td>Father</td>
+                                <td id="resFather">Md Akram Hossain</td>
+                            </tr>
+                            <tr>
+                                <td>Mother</td>
+                                <td id="resMother">Mst Reshna Khatun</td>
+                            </tr>
+                            <tr>
+                                <td>Student ID</td>
+                                <td id="resStudentId">20261234</td>
+                            </tr>
+                            <tr>
+                                <td>Session</td>
+                                <td id="resSession">2026-2027</td>
+                            </tr>
+                            <tr>
+                                <td>Group</td>
+                                <td id="resGroup">Science</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Marks Table -->
+                <div class="overflow-x-auto">
+                    <table class="marks-table">
+                        <thead>
+                            <tr>
+                                <th>Code</th>
+                                <th>Subject</th>
+                                <th>CQ</th>
+                                <th>MCQ</th>
+                                <th>PR</th>
+                                <th>Total Marks</th>
+                                <th>Grade</th>
+                                <th>Point</th>
+                                <th>CGPA</th>
+                            </tr>
+                        </thead>
+                        <tbody id="marksTableBody">
+                            <!-- Populated dynamically via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Bottom Action Buttons -->
+                <div class="no-print mt-6 flex flex-wrap items-center justify-between gap-3">
+                    <button type="button" onclick="downloadTranscript()" class="bg-[#d9534f] hover:bg-[#c9302c] active:bg-[#ac2925] text-white font-medium text-[14px] px-[18px] py-[9px] rounded-[4px] transition-colors cursor-pointer shadow-xs">
+                        Download Transcript
+                    </button>
+                    <button type="button" onclick="searchAgain()" class="bg-[#5cb85c] hover:bg-[#449d44] active:bg-[#398439] text-white font-medium text-[14px] px-[18px] py-[9px] rounded-[4px] transition-colors cursor-pointer shadow-xs">
+                        Search Again
+                    </button>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="no-print text-right text-[13px] text-[#555555] pb-6 px-2 sm:px-0">
+            Developed and maintained by 
+            <a href="https://rajit.net" target="_blank" rel="noopener noreferrer" class="text-[#337ab7] hover:underline font-medium">
+                rajIT Solutions Ltd.
+            </a>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript Logic for Portal Validation, Data Rendering & Navigation -->
+    <script>
+        /**
+         * Pre-configured student database matching the provided Result Sheet.
+         * Out of 30 full marks per subject.
+         */
+        const studentDatabase = {
+            "20261234": {
+                name: "MD. SHAMS AL RAFIN",
+                father: "Md Akram Hossain",
+                mother: "Mst Reshna Khatun",
+                studentId: "20261234",
+                session: "2026-2027",
+                group: "Science",
+                cgpa: "3.57",
+                subjects: [
+                    { code: "101", subject: "Bangla", cq: "5", mcq: "15", pr: "-", total: "20", grade: "A-", point: "3.5" },
+                    { code: "107", subject: "English", cq: "-", mcq: "-", pr: "-", total: "19", grade: "A-", point: "3.5" },
+                    { code: "275", subject: "ICT", cq: "5", mcq: "20", pr: "-", total: "25", grade: "A+", point: "5.0" },
+                    { code: "174", subject: "Physics", cq: "9", mcq: "12", pr: "-", total: "21", grade: "A", point: "4.0" },
+                    { code: "176", subject: "Chemistry", cq: "5", mcq: "10", pr: "-", total: "15", grade: "B", point: "3.0" },
+                    { code: "178", subject: "Biology", cq: "4", mcq: "18", pr: "-", total: "22", grade: "A", point: "4.0" },
+                    { code: "265", subject: "Higher Mathematics", cq: "2", mcq: "10", pr: "-", total: "12", grade: "C", point: "2.0" }
+                ]
+            }
+        };
+
+        // DOM Elements
+        const searchView = document.getElementById("searchView");
+        const resultView = document.getElementById("resultView");
+        const resultSearchForm = document.getElementById("resultSearchForm");
+        const errorAlert = document.getElementById("errorAlert");
+        const errorText = document.getElementById("errorText");
+
+        /**
+         * Displays an inline error message box inside the search form.
+         * @param {string} message - The error message to show.
+         */
+        function showError(message) {
+            errorText.textContent = message;
+            errorAlert.classList.remove("hidden");
+        }
+
+        /**
+         * Hides the error message box.
+         */
+        function hideError() {
+            errorAlert.classList.add("hidden");
+            errorText.textContent = "";
+        }
+
+        /**
+         * Handles the Search Form submission, validates inputs, and renders the result sheet.
+         */
+        resultSearchForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            hideError();
+
+            const studentId = document.getElementById("studentId").value.trim();
+            const level = document.getElementById("level").value;
+            const exam = document.getElementById("exam").value;
+            const classTest = document.getElementById("classTest").value;
+
+            // Step 1: Validate required fields
+            if (!studentId) {
+                showError("Please enter a valid Student ID.");
+                document.getElementById("studentId").focus();
+                return;
+            }
+            if (!level) {
+                showError("Please select your Level (e.g., HSC 1st Year).");
+                document.getElementById("level").focus();
+                return;
+            }
+            if (!exam) {
+                showError("Please select an Exam.");
+                document.getElementById("exam").focus();
+                return;
+            }
+
+            // Step 2: Look up student record
+            const student = studentDatabase[studentId];
+            if (!student) {
+                showError("No result found for Student ID '" + studentId + "'. Please check your ID and try again.");
+                return;
+            }
+
+            // Step 3: Populate Student Info Table
+            document.getElementById("resExam").textContent = (exam || "Class Test-1") + " - 2026";
+            document.getElementById("resClassTest").textContent = classTest && classTest !== "None" ? classTest : "1st Class Test";
+            document.getElementById("resName").textContent = student.name;
+            document.getElementById("resFather").textContent = student.father;
+            document.getElementById("resMother").textContent = student.mother;
+            document.getElementById("resStudentId").textContent = student.studentId;
+            document.getElementById("resSession").textContent = student.session;
+            document.getElementById("resGroup").textContent = student.group;
+
+            // Step 4: Populate Marks Table
+            const tbody = document.getElementById("marksTableBody");
+            tbody.innerHTML = "";
+
+            student.subjects.forEach((item, index) => {
+                const tr = document.createElement("tr");
+
+                let rowHtml = `
+                    <td>${item.code}</td>
+                    <td>${item.subject}</td>
+                    <td>${item.cq}</td>
+                    <td>${item.mcq}</td>
+                    <td>${item.pr}</td>
+                    <td>${item.total}</td>
+                    <td>${item.grade}</td>
+                    <td>${item.point}</td>
+                `;
+
+                // Add CGPA cell spanning all rows on the first row
+                if (index === 0) {
+                    rowHtml += `<td rowspan="${student.subjects.length}" class="font-medium align-middle">${student.cgpa}</td>`;
+                }
+
+                tr.innerHTML = rowHtml;
+                tbody.appendChild(tr);
+            });
+
+            // Step 5: Switch to Result View
+            searchView.classList.add("hidden");
+            resultView.classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        /**
+         * Triggers browser print dialog with clean @media print styles for PDF transcript.
+         */
+        function downloadTranscript() {
+            window.print();
+        }
+
+        /**
+         * Switches back to the Search Form view.
+         */
+        function searchAgain() {
+            resultView.classList.add("hidden");
+            searchView.classList.remove("hidden");
+            hideError();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+    </script>
+</body>
+</html>
